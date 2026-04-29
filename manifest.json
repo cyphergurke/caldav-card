@@ -1,0 +1,10 @@
+{
+  "id": "caldav-card",
+  "name": "CalDAV Card",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "ADHD-friendly card workflow with one-way CalDAV calendar sync.",
+  "author": "",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}

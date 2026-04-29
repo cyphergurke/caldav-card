@@ -1,0 +1,5 @@
+.caldav-card-output {
+  white-space: pre-wrap;
+  font-family: var(--font-monospace);
+  font-size: var(--font-ui-small);
+}
